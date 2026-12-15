@@ -1,2 +1,2 @@
-Pratikesh has learned python file handling
+write read operation 
 Now doing genai course
