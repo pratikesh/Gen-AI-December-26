@@ -1,0 +1,2 @@
+Pratikesh has learned python file handling
+Now doing genai course
