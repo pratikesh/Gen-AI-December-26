@@ -1,6 +1,6 @@
 def chatbot_response(user_input):
     user_input = user_input.lower()
-    
+
     # hello / hi  -> "Hello! How can I help you?"
     # python      -> "Python is a programming language."
     # genai       -> "GenAI is used to generate new content."
@@ -21,6 +21,8 @@ def chatbot_response(user_input):
 
 print("Welcome to Python Chatbot!")
 print("Type 'bye' to exit.")
+name = input("What is your name? ")
+print(f"Hello, {name}! How can I help you?")
 
 while True:
     question = input("You: ")
