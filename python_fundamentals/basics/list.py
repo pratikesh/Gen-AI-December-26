@@ -20,3 +20,14 @@ print(nums)                               # → [1, 2, 5, 9]
 print(nums.pop(), nums)                   # → 9 [1, 2, 5]
 
 print("billing" in ["billing", "technical"])   # → True
+
+
+
+topics = ["Python", "APIs", "LLMs"]
+
+print(topics[0])  # Python
+
+topics.append("RAG")
+topics.remove("APIs")
+
+print(topics)

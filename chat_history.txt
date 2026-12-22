@@ -1,0 +1,10 @@
+you: about
+assistant: College is best in the city, For more information you can check the college official website
+you: course
+assistant: CHeck college website and open course sections for more course details
+you: contact
+assistant: You can contact us on 7021456220
+you: admin
+assistant: None
+you: admission
+assistant: For admission related queries, you can contact on the 1234567892 number

@@ -24,3 +24,38 @@ for t, a in zip(tickets, answers):
 
 # print(list(range(3)))                     # → [0, 1, 2]
 # print(list(range(2, 10, 3)))              # → [2, 5, 8]      (start, stop, step)
+
+
+topics = ["Python", "APIs", "LLMs"]
+
+# for topic in topics:
+#     print(topic)
+
+
+# for number in range(1, 6):
+#     print(number)
+
+#Repeats while a condition remains true.
+# count = 1
+# while count <= 10:
+#     print(count)
+#     count += 1
+
+#Stops the nearest enclosing loop.
+# for number in range(1, 10):
+#     if number == 5:
+#         break
+#     print(number)
+
+#Skips the rest of the current iteration and moves to the next iteration.
+for number in range(1, 10):
+    if number == 3:
+        continue
+    print(number)
+    
+    
+#Provides an index and value while iterating.
+    topics = ["Python", "JSON", "RAG"]
+
+for index, topic in enumerate(topics, start=1):
+    print(index, topic)

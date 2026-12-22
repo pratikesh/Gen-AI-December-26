@@ -1,10 +1,10 @@
-def stream_words(text):
-    for word in text.split():
-        yield word + " "                   # pause here, hand over one word
+# def stream_words(text):
+#     for word in text.split():
+#         yield word + " "                   # pause here, hand over one word
 
-for piece in stream_words("The cat sat on the mat"):
-    print(piece, end="W", flush=True)
-print()                                    # → The cat sat on the mat
+# for piece in stream_words("The cat sat on the mat"):
+#     print(piece, end="W", flush=True)
+# print()                                    # → The cat sat on the mat
 
 
 # def count_to(n):
@@ -20,3 +20,26 @@ print()                                    # → The cat sat on the mat
 # # → got 2
 # # →   (producing 3)
 # # → got 3
+
+# def count_up_to(data):
+#     counter = 1;
+#     print(f"Counting up to {data}")
+#     # for num in data:
+#     #     print(num)
+#     while counter <= data:
+#         print(counter)
+#         counter += 1
+
+# me = count_up_to(10);
+# print(me)
+
+
+
+def count_up_to(limit):
+    number = 1
+    while number <= limit:
+        yield number
+        number += 1
+
+for value in count_up_to(3):
+    print(value)

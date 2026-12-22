@@ -60,3 +60,27 @@ for attempt in range(1, 5):
 # → attempt 1 failed: server too slow
 # → attempt 2 failed: server too slow
 # → result: answer
+
+
+# try:
+#     number = int(input("Enter a number: "))
+#     print(100 / number)
+
+# except ValueError:
+#     print("Please enter a valid integer.")
+
+# except ZeroDivisionError:
+#     print("Cannot divide by zero.")
+    
+    
+    
+def withdraw(balance, amount):
+    if amount <= 0:
+        raise ValueError("Amount must be positive")
+
+    if amount > balance:
+        raise ValueError("Insufficient balance")
+
+    return balance - amount
+
+print(withdraw(1.1, 50))  # → 50

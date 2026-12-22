@@ -35,3 +35,14 @@ def show(*args, **kwargs):
     print(args, kwargs)
 
 show(1, 2, 'eeee', {'test': 'me'}, hello='hi', model="opus", effort="low")     # → (1, 2) {'model': 'opus', 'effort': 'low'}
+
+
+
+
+#variable scope
+
+def calculate():
+    result = 10 + 20
+    print(result) # 30
+
+print(calculate()) # None
